@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>Market Mosaic Blog</title>
+  <link>http://localhost/market-mosaic-site/blog/</link>
+  <description>Clarity-first design for dashboards and landing pages.</description>
+  <item><title>How to write clear dashboards</title><link>http://localhost/market-mosaic-site/blog/post-sample.html</link><guid>post-sample</guid></item>
+</channel></rss>
